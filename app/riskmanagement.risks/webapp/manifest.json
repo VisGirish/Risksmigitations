@@ -13,6 +13,7 @@
     "sourceTemplate": {
       "id": "@sap/generator-fiori:lrop",
       "version": "1.20.0",
+      
       "toolsId": "f1b5ab82-9b05-4896-bfd1-2e5d2a324b78"
     },
     "dataSources": {
@@ -22,7 +23,7 @@
         "settings": {
           "annotations": [],
           "odataVersion": "4.0"
-          
+
         }
       }
     },
